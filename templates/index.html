@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>NOVA AI Assistant</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+  <canvas id="matrixCanvas"></canvas>
+
+  <div id="startup" class="startup">
+    <div class="scanner"></div>
+    <div class="startup-core"></div>
+    <h2>NOVA SYSTEM INITIALIZING</h2>
+    <p id="bootText">Loading neural interface...</p>
+  </div>
+
+  <div id="wakeHUD" class="wake-hud">
+    <div class="hud-ring ring-one"></div>
+    <div class="hud-ring ring-two"></div>
+    <div class="hud-ring ring-three"></div>
+    <h2>NOVA LISTENING</h2>
+    <p>Command interface active</p>
+  </div>
+
+  <div id="glitchTransition" class="glitch-transition">
+    <h2>NOVA UNDERGROUND MODE</h2>
+    <p>Switching interface...</p>
+  </div>
+
+  <main class="nova-dashboard">
+
+    <aside class="side-panel">
+      <div class="brand-card">
+        <h1>NOVA</h1>
+        <p>AI COMMAND INTERFACE</p>
+      </div>
+
+      <div class="system-card">
+        <h3>SYSTEM STATUS</h3>
+        <p>VOICE SYSTEMS <span>ONLINE</span></p>
+        <p>NEURAL INTERFACE <span>ONLINE</span></p>
+        <p>COMMAND MATRIX <span>ACTIVE</span></p>
+        <p>CONNECTION <span>SECURE</span></p>
+      </div>
+
+      <div class="mode-card">
+        <h3>MODE</h3>
+        <h2 id="modeText">STANDARD</h2>
+      </div>
+
+      <div class="listen-card">
+        <button id="novaCircle" class="voice-orb">
+          <span></span>
+        </button>
+        <p>Say “Nova” to activate</p>
+      </div>
+
+      <div class="version-card">
+        <h3>NOVA v1.0.0</h3>
+        <p>All systems operational.</p>
+      </div>
+    </aside>
+
+    <section class="main-interface">
+      <div class="time-box" id="timeBox">00:00:00</div>
+
+      <div class="ai-stage">
+        <div class="waveform">
+          <span></span><span></span><span></span><span></span><span></span>
+          <span></span><span></span><span></span><span></span><span></span>
+        </div>
+
+      <div class="ai-face insane-face">
+      <div class="holo-ring ring-a"></div>
+      <div class="holo-ring ring-b"></div>
+      <div class="holo-ring ring-c"></div>
+
+      <div class="face-grid"></div>
+      <div class="face-glow"></div>
+
+      <div class="face-head">
+        <div class="face-node n1"></div>
+        <div class="face-node n2"></div>
+        <div class="face-node n3"></div>
+        <div class="face-node n4"></div>
+        <div class="face-node n5"></div>
+
+        <div class="cyber-eye left-eye">
+          <div class="eye-scan"></div>
+          <div class="pupil"></div>
+        </div>
+
+        <div class="cyber-eye right-eye">
+          <div class="eye-scan"></div>
+          <div class="pupil"></div>
+        </div>
+
+        <div class="cyber-nose"></div>
+
+        <div class="cyber-mouth">
+          <span></span>
+          <span></span>
+          <span></span>
+          <span></span>
+          <span></span>
+        </div>
+
+        <div class="cyber-jaw"></div>
+      </div>
+    </div>
+
+      <div class="chat-area">
+        <div class="message nova-msg">
+          <h3>NOVA</h3>
+          <p id="novaText">Waiting for command...</p>
+        </div>
+
+        <div class="message user-msg">
+          <h3>YOU</h3>
+          <p id="userText">...</p>
+        </div>
+
+        <div class="status-bar">
+          <span>🎙️</span>
+          <p id="status">Say Nova to activate</p>
+        </div>
+      </div>
+    </section>
+
+    <aside class="right-panel">
+      <h3>VOICE LEVEL</h3>
+      <div class="voice-bars">
+        <span></span><span></span><span></span><span></span><span></span>
+        <span></span><span></span><span></span><span></span><span></span>
+      </div>
+    </aside>
+
+  </main>
+
+  <script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+</html>
